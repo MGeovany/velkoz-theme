@@ -1,0 +1,19 @@
+{
+  "name": "velkoz-theme",
+  "displayName": "Velkoz Theme",
+  "description": "Dark theme inspired by Maokai — toxic greens, bark browns, amber eyes",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Velkoz",
+        "uiTheme": "vs-dark",
+        "path": "./themes/velkoz-color-theme.json"
+      }
+    ]
+  }
+}
