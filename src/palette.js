@@ -1,5 +1,5 @@
 /**
- * Single source of truth for all Maokai-inspired colors.
+ * Single source of truth for theme colors.
  * Every other module imports from here — never hardcode hex values elsewhere.
  */
 const palette = {
@@ -19,7 +19,7 @@ const palette = {
   fg3:    '#38483A',   // line numbers inactive
   fg4:    '#7A9478',   // line numbers active
 
-  // ── Syntax accent colors (the Maokai palette) ───────────────────────────
+  // ── Syntax accent colors ────────────────────────────────────────────────
   coral:  '#E06C75',   // keywords (import, const, function…) — vivid red
   gold:   '#E5C07B',   // function names, method definitions
   amber:  '#D19A66',   // numbers, numeric literals
